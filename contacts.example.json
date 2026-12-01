@@ -1,0 +1,12 @@
+{
+  "+910000000001": {"name": "Example Mother", "relation": "Family", "priority": "Critical"},
+  "+910000000002": {"name": "Example Father", "relation": "Family", "priority": "Critical"},
+  "+910000000003": {"name": "Example HOD", "relation": "Professor", "priority": "High"},
+  "+910000000004": {"name": "Example Class Mentor", "relation": "Faculty", "priority": "High"},
+  "+910000000005": {"name": "Example Project Guide", "relation": "Mentor", "priority": "High"},
+  "+910000000006": {"name": "Example Best Friend", "relation": "Close Friend", "priority": "Normal"},
+  "+910000000007": {"name": "Example Classmate", "relation": "Classmate", "priority": "Normal"},
+  "+910000000008": {"name": "Example Team Lead", "relation": "Project Teammate", "priority": "Normal"},
+  "+910000000009": {"name": "Example Delivery Agent", "relation": "Service", "priority": "Low"},
+  "+910000000010": {"name": "Example Recruiter", "relation": "Unknown Contact", "priority": "Low"}
+}
