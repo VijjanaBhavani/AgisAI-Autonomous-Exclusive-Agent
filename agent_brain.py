@@ -50,11 +50,9 @@ async def run_agis_agent(caller_number: str, call_time: str):
     response = await agent.ainvoke({"messages": [("user", prompt)]})
     final_msg = response["messages"][-1].content
     if isinstance(final_msg, list):
-        text_parts = [p.get("text", "") for p in final_msg if isinstance(p, dict)]
-        print("\n--- AgisAI Executive Decision ---\n", "".join(text_parts))
-    else:
-        print("\n--- AgisAI Executive Decision ---\n", final_msg)
-
+        return "".join(p.get("text", "") for p in final_msg if isinstance(p, dict))
+    return final_msg
 
 if __name__ == "__main__":
-    asyncio.run(run_agis_agent("+919876543210", "10:15"))
+    result = asyncio.run(run_agis_agent("+919876543210", "10:15"))
+    print("\n--- AgisAI Executive Decision ---\n", result)
